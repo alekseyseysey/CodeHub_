@@ -1,0 +1,235 @@
+.order {
+  background-image: url("../../img/bgSecond.svg");
+  background-color: rgba(39, 39, 51, 1);
+  margin-top: 202px;
+  color: #fff;
+  box-sizing: border-box;
+  padding: 121px 0;
+
+  &__title {
+    text-align: center;
+    font-family: Lato, Arial, sans-serif;
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 100%;
+    vertical-align: middle;
+    text-transform: uppercase;
+    margin: 0 auto;
+    span {
+      color: $color-primary;
+    }
+  }
+
+  &__description {
+    font-family: Lato, Arial, sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 100%;
+    vertical-align: middle;
+    color: rgba(187, 187, 187, 1);
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    text-align: center;
+  }
+}
+
+.form {
+
+  &__row {
+    display: flex;
+    gap: 22.5px;
+    margin-bottom: 15px;
+    justify-content: space-between;
+    @media (max-width: 768px) {
+      flex-direction: column;
+    }
+  }
+
+  &__input {
+    flex: 1;
+    max-width: 370px;
+    box-sizing: border-box;
+    padding: 10px;
+    border-width: 1px;
+    opacity: 1;
+    gap: 5px;
+    border-radius: 3px;
+    font-family: Lato, Arial, sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 100%;
+    vertical-align: middle;
+
+  }
+  .range{
+    width: 100%;
+    max-width: 777px;
+    &__label{
+      padding: 4.5px;
+      display: flex;
+      justify-content: space-between;
+      font-family: Lato, Arial, sans-serif;
+      font-weight: 400;
+      font-size: 18px;
+      line-height: 100%;
+    }
+  }
+  &__range{
+    max-width: 777px;
+    width: 100%;
+  }
+
+  .range {
+    width: 100%;
+
+    &__input {
+      width: 100%;
+      background: transparent;
+      appearance: none;
+      -webkit-appearance: none;
+      cursor: pointer;
+    }
+
+    &__input:focus {
+      outline: none;
+    }
+
+    &__input::-webkit-slider-runnable-track {
+      height: 6px;
+      background: #bfbfc4;
+      border-radius: 999px;
+    }
+
+    &__input::-moz-range-track {
+      height: 6px;
+      background: #bfbfc4;
+      border-radius: 999px;
+    }
+
+    &__input::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 24px;
+      height: 24px;
+      margin-top: -9px;
+      border-radius: 50%;
+      background: #42a9ed;
+      border: 3px solid #286690;
+      box-shadow: 0 0 0 0 rgba(0, 0, 0, 0);
+    }
+
+    &__input::-moz-range-thumb {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #42a9ed;
+      border: 3px solid #286690;
+      box-shadow: none;
+    }
+  }
+
+  .file-upload {
+    display: inline-block;
+    cursor: pointer;
+    max-width: 370px;
+    width: 100%;
+
+    &__input {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      margin: -1px;
+      padding: 0;
+      overflow: hidden;
+      border: 0;
+      clip: rect(0 0 0 0);
+      clip-path: inset(100%);
+      white-space: nowrap;
+    }
+
+    &__button {
+      width: 100%;
+      box-sizing: border-box;
+      min-height: 48px;
+      padding: 10px 20px;
+      border: 1px solid #3e9cdc;
+      background-color: #ffffff;
+      color: #272733;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      text-transform: uppercase;
+      font-size: 15px;
+      line-height: 1.2;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      transition:
+              background-color 0.2s ease,
+              color 0.2s ease,
+              border-color 0.2s ease,
+              transform 0.2s ease;
+    }
+    &__button:hover{
+    background: $color-primary;
+      color: white;
+    }
+
+    &__icon {
+      flex-shrink: 0;
+    }
+
+    &:hover &__button {
+      background-color: #3e9cdc;
+      color: #ffffff;
+    }
+
+    &:active &__button {
+      transform: translateY(1px);
+    }
+
+    &__input:focus-visible + &__button {
+      outline: 2px solid #3e9cdc;
+      outline-offset: 2px;
+    }
+  }
+
+
+
+  &__submit {
+    display: block;
+    margin: 40px auto 0;
+    width: 100%;
+    max-width: 370px;
+    height: 48px;
+    opacity: 1;
+    border-radius: 4px;
+    border-width: 1px;
+    gap: 10px;
+    padding: 15px 10px 15px 10px;
+    font-family: Lato, Arial, sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+    line-height: 100%;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: uppercase;
+
+  }
+}
+
+@media (max-width: 768px) {
+  .form {
+    &__input {
+      max-width: none;
+    }
+    .file-upload {
+      max-width: none;
+    }
+    &__submit{
+      max-width: none;
+    }
+  }
+
+}

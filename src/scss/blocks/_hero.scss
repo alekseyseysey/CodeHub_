@@ -1,0 +1,89 @@
+.hero {
+  color: #fff;
+  box-sizing: border-box;
+  margin-top: 103px;
+  &__inner{
+  }
+
+  &__title {
+    color: $color-primary;
+    font-family: Lato, Arial, sans-serif;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 100%;
+    text-transform: uppercase;
+
+    @media (max-width: 480px) {
+      font-size: 35px;
+    }
+
+    @media (max-width: 380px) {
+      font-size: 30px;
+    }
+
+    span {
+      color: black;
+    }
+  }
+
+  .text-list{
+    color: black;
+    font-family: Lato, Arial, sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 100%;
+    vertical-align: middle;
+
+  }
+
+  &__list {
+    margin-top: 10px;
+    color: black;
+    list-style-type: "- ";
+
+    li{
+      font-family: Lato, Arial, sans-serif;
+      font-weight: 400;
+      font-size: 20px;
+      line-height: 100%;
+      vertical-align: middle;
+
+    }
+  }
+
+  &__actions {
+    display: flex;
+    margin-top: 95px;
+    gap: 30px;
+
+    .btn {
+      width: 183px;
+      height: 43px;
+      top: 604px;
+      left: 376px;
+      opacity: 1;
+      gap: 10px;
+      border-radius: 4px;
+      border-width: 1px;
+      padding: 15px 10px 15px 10px;
+      font-family: Lato, Arial, sans-serif;
+      font-weight: 400;
+      font-size: 13px;
+      line-height: 100%;
+      text-align: center;
+      vertical-align: middle;
+      text-transform: uppercase;
+
+
+      &--primary {
+        background: $color-primary;
+        color: $color-white;
+      }
+
+      &--secondary {
+        background: white;
+        border: 1px solid #ccc;
+      }
+    }
+  }
+}
