@@ -28,6 +28,8 @@
     }
   }
 
+
+
   &__icon {
     width: 100px;
     height: 100px;
@@ -46,7 +48,12 @@
       height: 55px;
       object-fit: contain;
       display: block;
+      transition: transform 0.2s ease;
     }
+  }
+
+  &__icon:hover img{
+    transform: translateY(-8px);
   }
 
   &__text {

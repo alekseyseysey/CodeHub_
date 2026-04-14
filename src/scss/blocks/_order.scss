@@ -74,6 +74,9 @@
       font-size: 18px;
       line-height: 100%;
     }
+    &__value{
+      min-width:50px ;
+    }
   }
   &__range{
     max-width: 777px;
@@ -171,11 +174,6 @@
               border-color 0.2s ease,
               transform 0.2s ease;
     }
-    &__button:hover{
-    background: $color-primary;
-      color: white;
-    }
-
     &__icon {
       flex-shrink: 0;
     }
